@@ -1,0 +1,27 @@
+# Abaqus job files (everything in jobs/ is generated, except the hook)
+jobs/*
+!jobs/abaqus_v6.env
+*.odb
+*.odb_f
+*.lck
+*.rpy
+*.rpy.*
+*.rec
+*.023
+*.SMABulk
+*.exception
+abaqus_acis.log
+
+# Exported results (regenerate with abqhist/extract.py)
+results/
+
+# Personal CAE models
+*.cae
+*.jnl
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+.venv/

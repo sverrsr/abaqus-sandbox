@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abqhist"
+version = "0.2.0"
+description = "Abaqus history output to pandas and plots, automatically after every job"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["abqhist"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
